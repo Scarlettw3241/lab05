@@ -1,0 +1,92 @@
+/*
+filename: Eaint Wunna Aung
+
+author: Eaint Wunna Aung
+
+created: 4/8/2026
+
+last modified: 6/12/2026
+
+description: [html files it refers to (if known)]*/
+
+
+ *{
+    font-family: calibri, sans-serif;
+    color: #2F4F4F;
+}
+
+
+h1 {
+    color: purple;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+h2 {
+    color: rgb(0,128,128);
+    font-weight: bold;
+    font-size: 1.5em;
+}
+
+#heading{
+    color:red;
+}
+
+aside, footer {
+    font-style: italic;
+}
+
+h1, h2, h3 {
+    font-family: arial, sans-serif;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+/* ID Selectors */
+#images {
+    text-align: center;
+}
+
+/* Make sure to add id="heading-style" to your <h3>Headings</h3> in the HTML */
+#heading-style {
+    color: red;
+}
+
+/* Class Selectors */
+.special {
+    color: darkorange;
+    font-weight: bold;
+}
+
+/* Make sure to add class="right-align" to <th>Jan</th> and <th>Feb</th> in the HTML */
+.right-align {
+    text-align: right;
+}
+
+/* Contextual Selectors */
+nav a {
+    text-decoration: none;
+    padding: 0.2em 0.6em;
+    border: 4px solid #ccc;
+    color: inherit; /* Keeps the text color consistent */
+}
+
+
+
+/* Nested list: square bullets for UL inside OL */
+ol ul {
+    list-style-type: square;
+}
+
+/* Pseudo classes */
+aside:hover {
+    display: none;
+}
+
+nav a:hover {
+    background-color: lightblue;
+    border-color: darkblue;
+}
+

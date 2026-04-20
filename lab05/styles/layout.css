@@ -1,0 +1,116 @@
+/*
+filename: layout.css
+author: Eaint Wunna Aung
+created: 19/04/2026
+description: CSS layout styling for lab05
+*/
+
+/* Step 2: Override hover effect */
+aside:hover {
+    display: block;
+}
+
+/* Menu inline */
+.menu {
+    display: inline-block;
+}
+
+/* Remove list bullets in nav if needed */
+nav ul {
+    list-style: none;
+}
+
+/* Step 3: Box model for aside */
+aside {
+    border: 2px solid gray;
+    margin: 1em;
+    padding: 1em;
+    background-image: url("images/fade.jpg");
+    width: 30%;
+    float: right;
+    box-shadow: 10px 10px 5px #aaaaaa;
+}
+
+/* Header styling */
+header {
+    border: 1px solid darkgray;
+    margin: 0.5em;
+    padding: 0.5em;
+    background-color: lightgray;
+    text-align: center;
+}
+
+/* Footer top border only */
+footer {
+    border-top: 4px double blue;
+    clear: both;
+}
+
+/* Step 4: Layout positioning */
+
+/* Lists section left */
+#lists {
+    float: left;
+    width: 45%;
+}
+
+/* Tables section right */
+#tables {
+    float: right;
+    width: 45%;
+}
+
+/* Center table */
+table {
+    margin: auto;
+}
+
+/* Hyperlinks clearing floats */
+#hyperlinks {
+    clear: both;
+}
+
+/* Images section right under tables */
+#images {
+    float: right;
+}
+
+/* Figure border */
+figure {
+    border: 2px solid #ccc;
+    padding: 0.5em;
+}
+
+/* Equal widths + center text */
+#lists, #tables, #images, #hyperlinks {
+    text-align: center;
+}
+
+/* Fix list alignment */
+ol, ul, dl {
+    text-align: left;
+}
+
+/* Article min width */
+article {
+    min-width: 30em;
+}
+
+/* Step 5: Footer layout */
+footer p {
+    display: inline-block;
+    width: 33%;
+}
+
+footer p:first-child {
+    float: left;
+}
+
+footer p:nth-child(2) {
+    text-align: center;
+}
+
+footer p:last-child {
+    float: right;
+    text-align: right;
+}
